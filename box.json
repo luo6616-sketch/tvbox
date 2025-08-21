@@ -1,0 +1,53 @@
+{
+  "lives": [
+    {
+      "group": "央视频道",
+      "channels": [
+        { "name": "CCTV-1 综合", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225804/index.m3u8" },
+        { "name": "CCTV-2 财经", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226195/index.m3u8" },
+        { "name": "CCTV-3 综艺", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226397/index.m3u8" },
+        { "name": "CCTV-4 中文国际", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226191/index.m3u8" },
+        { "name": "CCTV-5 体育", "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226395/index.m3u8" },
+        { "name": "CCTV-6 电影", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226393/index.m3u8" },
+        { "name": "CCTV-7 国防军事", "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226192/index.m3u8" },
+        { "name": "CCTV-8 电视剧", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226391/index.m3u8" },
+        { "name": "CCTV-9 纪录", "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226197/index.m3u8" },
+        { "name": "CCTV-13 新闻", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226233/index.m3u8" }
+      ]
+    },
+    {
+      "group": "卫视频道",
+      "channels": [
+        { "name": "湖南卫视", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226210/index.m3u8" },
+        { "name": "东方卫视", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8" },
+        { "name": "北京卫视", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226208/index.m3u8" },
+        { "name": "浙江卫视", "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226199/index.m3u8" },
+        { "name": "江苏卫视", "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226206/index.m3u8" },
+        { "name": "深圳卫视", "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226202/index.m3u8" }
+      ]
+    },
+    {
+      "group": "港澳台频道",
+      "channels": [
+        { "name": "凤凰中文", "url": "http://play-live.ifeng.com/live/06OLEEWQKN4.m3u8" },
+        { "name": "凤凰资讯", "url": "http://play-live.ifeng.com/live/06OLEEWQKN4.m3u8" },
+        { "name": "TVB J2", "url": "http://pull-l3-cny.douyincdn.com/live/2deef6b44d5b321ae3b7f12c1.m3u8" }
+      ]
+    },
+    {
+      "group": "国际频道",
+      "channels": [
+        { "name": "BBC News", "url": "http://bbcwssc.ic.llnwd.net/stream/bbcwssc_mp1_ws-eieuk" },
+        { "name": "CNN International", "url": "http://cnn-cdn.live.cdn.bitgravity.com/live/CNNIntl.m3u8" },
+        { "name": "NHK World", "url": "http://nhkworldlive.akamaized.net/hls/live/2000250/nhkworld-hls/index.m3u8" },
+        { "name": "Al Jazeera English", "url": "http://aljazeera-eng-lh.akamaihd.net/i/aljazeera_1@178623/master.m3u8" },
+        { "name": "France 24 English", "url": "http://f24hls-i.akamaihd.net/hls/live/2031556/f24_en_aac_1/master.m3u8" },
+        { "name": "Sky News", "url": "http://skynews.akamaized.net/live/skynews_global/skynews_global.m3u8" },
+        { "name": "Bloomberg", "url": "http://bloomberg-lh.akamaihd.net/i/bloomberg_live@148384/index_1_av-p.m3u8" },
+        { "name": "Deutsche Welle (DW)", "url": "http://dwstream-lh.akamaihd.net/i/dwstream_1@107748/master.m3u8" },
+        { "name": "Russia Today (RT)", "url": "http://rt-live.akamaized.net/hls/rt_en.m3u8" },
+        { "name": "NHK World Premium", "url": "http://nhkworldpremium.akamaized.net/hls/live/2000251/nhkworld-premium/index.m3u8" }
+      ]
+    }
+  ]
+}
